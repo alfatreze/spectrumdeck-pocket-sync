@@ -373,8 +373,10 @@ fn cross_verify_rust_index_and_artwork_with_python_catalog_py() {
     assert_eq!(plan.covers_to_convert.len(), 3);
     ingest::execute_sync(&p, &h, &plan, &mut |_| {}).unwrap();
 
-    let catalog_py = PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-        .join("../../tools/catalog.py");
+    // tools/ is inside the crate in the standalone repository, and at the root in SpectrumDeck.
+    let manifest = PathBuf::from(env!("CARGO_MANIFEST_DIR"));
+    let local = manifest.join("tools/catalog.py");
+    let catalog_py = if local.is_file() { local } else { manifest.join("../../tools/catalog.py") };
     let out = std::process::Command::new("python3")
         .arg(catalog_py)
         .arg("inspect")

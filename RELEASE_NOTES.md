@@ -1,5 +1,6 @@
-SpectrumDeck Pocket Sync plugin v0.2.1
+SpectrumDeck Pocket Sync plugin v0.5.0
 
-Adds an original SpectrumDeck plugin cover and the logo_url metadata needed by Pocket Sync. Includes editable SVG and PNG artwork with retained font licence. Card scanning and publication behavior remain as in v0.2.0.
-
-Refresh Plugins in Pocket Sync to display the new cover.
+- Syncs games on the card into the live SpectrumDeck library (index.bin and artwork.bin), showing the plan first.
+- Ignore list, same-name cover conversion and a game controls resync from ZXDB and curated data.
+- "Check the card" no longer reports copies of already indexed games as new.
+- Declares Pocket Sync plugin runtime 2.

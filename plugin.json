@@ -1,6 +1,7 @@
 {
+  "runtime_version": 2,
   "name": "SpectrumDeck Library",
-  "description": "Add games with guided card-folder browsing. Use the graphical desktop companion for local folders and archives. Preserves control presets.",
+  "description": "Scans ZX Spectrum games on your Pocket SD card, syncs or ignores titles without deleting ROMs, converts same-name cover images to SpectrumDeck tiles, and preserves controls.sav and core files.",
   "allowed_hosts": [],
-  "logo_url": "https://raw.githubusercontent.com/alfatreze/spectrumdeck-pocket-sync/v0.3.0/assets/plugin-icon.png"
+  "logo_url": "https://raw.githubusercontent.com/alfatreze/spectrumdeck-pocket-sync/v0.5.0/assets/plugin-icon.png"
 }

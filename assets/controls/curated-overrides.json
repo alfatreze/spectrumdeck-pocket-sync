@@ -1,0 +1,1788 @@
+{
+  "schemaVersion": 1,
+  "description": "Curated ZX Spectrum per-game control profiles (CTL1 v1.2) for SpectrumDeck",
+  "games": {
+    "dynamitedan": {
+      "title": "Dynamite Dan",
+      "zxdbId": 1551,
+      "primaryPreset": 0,
+      "notes": "Kempston or Sinclair 1; Up/Fire jump, H pauses, Q quits, 1-4 select controls on menu.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "kempston", "code": 4},
+              {"kind": "kempston", "code": 3},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          },
+          {
+            "name": "Sinclair 1",
+            "bindings": [
+              {"kind": "zx", "code": 21},
+              {"kind": "zx", "code": 22},
+              {"kind": "zx", "code": 24},
+              {"kind": "zx", "code": 23},
+              {"kind": "zx", "code": 20},
+              {"kind": "zx", "code": 21},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          }
+        ],
+        "layerBinds": [
+          {"kind": "zx", "code": 15, "behavior": "pulse"},
+          {"kind": "zx", "code": 16, "behavior": "pulse"},
+          {"kind": "zx", "code": 18, "behavior": "pulse"},
+          {"kind": "zx", "code": 10, "behavior": "pulse"}
+        ],
+        "radial": [
+          {"label": "KEMPSTN", "bind": {"kind": "zx", "code": 15, "behavior": "pulse"}},
+          {"label": "SINCLR1", "bind": {"kind": "zx", "code": 16, "behavior": "pulse"}},
+          {"label": "PAUSE", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}},
+          {"label": "START", "bind": {"kind": "zx", "code": 35, "behavior": "pulse"}},
+          {"label": "QUIT", "bind": {"kind": "zx", "code": 10, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "manicminer": {
+      "title": "Manic Miner",
+      "zxdbId": 3012,
+      "primaryPreset": 0,
+      "notes": "Kempston or O/P/Space keyboard; ENTER starts, H pauses, M toggles music.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "kempston", "code": 4},
+              {"kind": "kempston", "code": 3},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 37, "behavior": "pulse"}
+            ]
+          },
+          {
+            "name": "Keys OP+Spc",
+            "bindings": [
+              {"kind": "zx", "code": 35},
+              {"kind": "none"},
+              {"kind": "zx", "code": 26},
+              {"kind": "zx", "code": 25},
+              {"kind": "zx", "code": 35},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "zx", "code": 37, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 35}
+            ]
+          }
+        ],
+        "radial": [
+          {"label": "START", "bind": {"kind": "zx", "code": 30, "behavior": "pulse"}},
+          {"label": "JUMP", "bind": {"kind": "zx", "code": 35, "behavior": "pulse"}},
+          {"label": "PAUSE", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}},
+          {"label": "MUSIC", "bind": {"kind": "zx", "code": 37, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "jetsetwilly": {
+      "title": "Jet Set Willy",
+      "zxdbId": 2589,
+      "primaryPreset": 0,
+      "notes": "Kempston or O/P/Space keyboard; ENTER starts, H pauses, M toggles music.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "kempston", "code": 4},
+              {"kind": "kempston", "code": 3},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 37, "behavior": "pulse"}
+            ]
+          },
+          {
+            "name": "Keys OP+Spc",
+            "bindings": [
+              {"kind": "zx", "code": 35},
+              {"kind": "none"},
+              {"kind": "zx", "code": 26},
+              {"kind": "zx", "code": 25},
+              {"kind": "zx", "code": 35},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "zx", "code": 37, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 35}
+            ]
+          }
+        ],
+        "radial": [
+          {"label": "START", "bind": {"kind": "zx", "code": 30, "behavior": "pulse"}},
+          {"label": "JUMP", "bind": {"kind": "zx", "code": 35, "behavior": "pulse"}},
+          {"label": "PAUSE", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}},
+          {"label": "MUSIC", "bind": {"kind": "zx", "code": 37, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "sabrewulf": {
+      "title": "Sabre Wulf",
+      "zxdbId": 9408,
+      "primaryPreset": 0,
+      "notes": "Ultimate menu: 1 Keys, 2 Kempston, 3 Interface 2, 4 Cursor, 0 Start; H pauses.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "kempston", "code": 4},
+              {"kind": "zx", "code": 20, "behavior": "pulse"},
+              {"kind": "zx", "code": 16, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          },
+          {
+            "name": "QAOP+Space",
+            "bindings": [
+              {"kind": "zx", "code": 10},
+              {"kind": "zx", "code": 5},
+              {"kind": "zx", "code": 26},
+              {"kind": "zx", "code": 25},
+              {"kind": "zx", "code": 35},
+              {"kind": "zx", "code": 20, "behavior": "pulse"},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          }
+        ],
+        "layerBinds": [
+          {"kind": "zx", "code": 15, "behavior": "pulse"},
+          {"kind": "zx", "code": 16, "behavior": "pulse"},
+          {"kind": "zx", "code": 17, "behavior": "pulse"},
+          {"kind": "zx", "code": 18, "behavior": "pulse"}
+        ],
+        "radial": [
+          {"label": "START", "bind": {"kind": "zx", "code": 20, "behavior": "pulse"}},
+          {"label": "KEMPSTN", "bind": {"kind": "zx", "code": 16, "behavior": "pulse"}},
+          {"label": "KEYS", "bind": {"kind": "zx", "code": 15, "behavior": "pulse"}},
+          {"label": "PAUSE", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}},
+          {"label": "SINCLR", "bind": {"kind": "zx", "code": 17, "behavior": "pulse"}},
+          {"label": "CURSOR", "bind": {"kind": "zx", "code": 18, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "knightlore": {
+      "title": "Knight Lore",
+      "zxdbId": 9366,
+      "primaryPreset": 0,
+      "notes": "Isometric Sabreman: Left/Right turn, Up forward, Fire jump, Down/SPACE pick up or drop.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "kempston", "code": 4},
+              {"kind": "zx", "code": 35},
+              {"kind": "zx", "code": 20, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          },
+          {
+            "name": "Sinclair 1",
+            "bindings": [
+              {"kind": "zx", "code": 21},
+              {"kind": "zx", "code": 22},
+              {"kind": "zx", "code": 24},
+              {"kind": "zx", "code": 23},
+              {"kind": "zx", "code": 20},
+              {"kind": "zx", "code": 35},
+              {"kind": "zx", "code": 17, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          }
+        ],
+        "layerBinds": [
+          {"kind": "zx", "code": 15, "behavior": "pulse"},
+          {"kind": "zx", "code": 16, "behavior": "pulse"},
+          {"kind": "zx", "code": 17, "behavior": "pulse"},
+          {"kind": "zx", "code": 18, "behavior": "pulse"}
+        ],
+        "radial": [
+          {"label": "START", "bind": {"kind": "zx", "code": 20, "behavior": "pulse"}},
+          {"label": "DROP", "bind": {"kind": "zx", "code": 35, "behavior": "pulse"}},
+          {"label": "KEMPSTN", "bind": {"kind": "zx", "code": 16, "behavior": "pulse"}},
+          {"label": "PAUSE", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}},
+          {"label": "KEYS", "bind": {"kind": "zx", "code": 15, "behavior": "pulse"}},
+          {"label": "SINCLR", "bind": {"kind": "zx", "code": 17, "behavior": "pulse"}},
+          {"label": "CURSOR", "bind": {"kind": "zx", "code": 18, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "aticatac": {
+      "title": "Atic Atac",
+      "zxdbId": 9305,
+      "primaryPreset": 0,
+      "notes": "Ultimate menu: 1-3 character/input, 5 Start; Fire weapon, SPACE picks up/drops items.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "kempston", "code": 4},
+              {"kind": "zx", "code": 35, "behavior": "pulse"},
+              {"kind": "zx", "code": 19, "behavior": "pulse"},
+              {"kind": "zx", "code": 16, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          },
+          {
+            "name": "Cursor",
+            "bindings": [
+              {"kind": "zx", "code": 23},
+              {"kind": "zx", "code": 24},
+              {"kind": "zx", "code": 19},
+              {"kind": "zx", "code": 22},
+              {"kind": "zx", "code": 20},
+              {"kind": "zx", "code": 35, "behavior": "pulse"},
+              {"kind": "zx", "code": 19, "behavior": "pulse"},
+              {"kind": "zx", "code": 17, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          }
+        ],
+        "layerBinds": [
+          {"kind": "zx", "code": 15, "behavior": "pulse"},
+          {"kind": "zx", "code": 16, "behavior": "pulse"},
+          {"kind": "zx", "code": 17, "behavior": "pulse"},
+          {"kind": "zx", "code": 19, "behavior": "pulse"}
+        ],
+        "radial": [
+          {"label": "START", "bind": {"kind": "zx", "code": 19, "behavior": "pulse"}},
+          {"label": "PICKUP", "bind": {"kind": "zx", "code": 35, "behavior": "pulse"}},
+          {"label": "KEMPSTN", "bind": {"kind": "zx", "code": 16, "behavior": "pulse"}},
+          {"label": "CURSOR", "bind": {"kind": "zx", "code": 17, "behavior": "pulse"}},
+          {"label": "KEY 1", "bind": {"kind": "zx", "code": 15, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "chasehq": {
+      "title": "Chase H.Q.",
+      "zxdbId": 903,
+      "primaryPreset": 0,
+      "notes": "Steer Left/Right, Up/Down High/Low gear & brake, Fire activates Turbo Boost.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "kempston", "code": 4},
+              {"kind": "zx", "code": 35, "behavior": "pulse"},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"}
+            ]
+          },
+          {
+            "name": "Sinclair 1",
+            "bindings": [
+              {"kind": "zx", "code": 21},
+              {"kind": "zx", "code": 22},
+              {"kind": "zx", "code": 24},
+              {"kind": "zx", "code": 23},
+              {"kind": "zx", "code": 20},
+              {"kind": "zx", "code": 35, "behavior": "pulse"},
+              {"kind": "zx", "code": 16, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"}
+            ]
+          }
+        ],
+        "radial": [
+          {"label": "TURBO", "bind": {"kind": "zx", "code": 35, "behavior": "pulse"}},
+          {"label": "START", "bind": {"kind": "zx", "code": 30, "behavior": "pulse"}},
+          {"label": "PAUSE", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}},
+          {"label": "KEY 1", "bind": {"kind": "zx", "code": 15, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "bubblebobble": {
+      "title": "Bubble Bobble",
+      "zxdbId": 722,
+      "primaryPreset": 0,
+      "notes": "Left/Right move, Up or B jumps, A fires bubbles; 1 starts 1P, H pauses.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "kempston", "code": 4},
+              {"kind": "kempston", "code": 3},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"}
+            ]
+          },
+          {
+            "name": "Sinclair 1",
+            "bindings": [
+              {"kind": "zx", "code": 21},
+              {"kind": "zx", "code": 22},
+              {"kind": "zx", "code": 24},
+              {"kind": "zx", "code": 23},
+              {"kind": "zx", "code": 20},
+              {"kind": "zx", "code": 21},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"}
+            ]
+          }
+        ],
+        "radial": [
+          {"label": "1P STRT", "bind": {"kind": "zx", "code": 15, "behavior": "pulse"}},
+          {"label": "2P STRT", "bind": {"kind": "zx", "code": 16, "behavior": "pulse"}},
+          {"label": "PAUSE", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}},
+          {"label": "ENTER", "bind": {"kind": "zx", "code": 30, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "cybernoid": {
+      "title": "Cybernoid",
+      "zxdbId": 1196,
+      "primaryPreset": 0,
+      "notes": "Kempston/Sinclair 1 + SPACE special weapon/bomb, 1-4 select weapons, H pauses.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "kempston", "code": 4},
+              {"kind": "zx", "code": 35, "behavior": "pulse"},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          },
+          {
+            "name": "Sinclair 1",
+            "bindings": [
+              {"kind": "zx", "code": 21},
+              {"kind": "zx", "code": 22},
+              {"kind": "zx", "code": 24},
+              {"kind": "zx", "code": 23},
+              {"kind": "zx", "code": 20},
+              {"kind": "zx", "code": 35, "behavior": "pulse"},
+              {"kind": "zx", "code": 16, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          }
+        ],
+        "layerBinds": [
+          {"kind": "zx", "code": 15, "behavior": "pulse"},
+          {"kind": "zx", "code": 16, "behavior": "pulse"},
+          {"kind": "zx", "code": 17, "behavior": "pulse"},
+          {"kind": "zx", "code": 18, "behavior": "pulse"}
+        ],
+        "radial": [
+          {"label": "SPECIAL", "bind": {"kind": "zx", "code": 35, "behavior": "pulse"}},
+          {"label": "BOMB", "bind": {"kind": "zx", "code": 15, "behavior": "pulse"}},
+          {"label": "SEEKER", "bind": {"kind": "zx", "code": 16, "behavior": "pulse"}},
+          {"label": "PAUSE", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}},
+          {"label": "SHIELD", "bind": {"kind": "zx", "code": 17, "behavior": "pulse"}},
+          {"label": "MACE", "bind": {"kind": "zx", "code": 18, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "f16combatpilot": {
+      "title": "F-16 Combat Pilot",
+      "zxdbId": 1704,
+      "primaryPreset": 0,
+      "notes": "Flight sim: Stick pitch/roll + Fire, SPACE weapon select, R+ABXY cockpit layer, 8-slot wheel.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "kempston", "code": 4},
+              {"kind": "zx", "code": 35, "behavior": "pulse"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 37, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          },
+          {
+            "name": "Sinclair 1",
+            "bindings": [
+              {"kind": "zx", "code": 21},
+              {"kind": "zx", "code": 22},
+              {"kind": "zx", "code": 24},
+              {"kind": "zx", "code": 23},
+              {"kind": "zx", "code": 20},
+              {"kind": "zx", "code": 35, "behavior": "pulse"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 37, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          }
+        ],
+        "layerBinds": [
+          {"kind": "zx", "code": 9, "behavior": "pulse"},
+          {"kind": "zx", "code": 39, "behavior": "pulse"},
+          {"kind": "zx", "code": 3, "behavior": "pulse"},
+          {"kind": "zx", "code": 13, "behavior": "pulse"}
+        ],
+        "radial": [
+          {"label": "WEAPON", "bind": {"kind": "zx", "code": 35, "behavior": "pulse"}},
+          {"label": "GEAR", "bind": {"kind": "zx", "code": 9, "behavior": "pulse"}},
+          {"label": "BRAKE", "bind": {"kind": "zx", "code": 39, "behavior": "pulse"}},
+          {"label": "CHAFF", "bind": {"kind": "zx", "code": 3, "behavior": "pulse"}},
+          {"label": "ECM", "bind": {"kind": "zx", "code": 12, "behavior": "pulse"}},
+          {"label": "RADAR", "bind": {"kind": "zx", "code": 13, "behavior": "pulse"}},
+          {"label": "MAP", "bind": {"kind": "zx", "code": 37, "behavior": "pulse"}},
+          {"label": "PAUSE", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "elite": {
+      "title": "Elite",
+      "zxdbId": 1601,
+      "primaryPreset": 0,
+      "notes": "Space combat & trade: Kempston/Sinclair flight + Fire, SPACE thrust, cockpit layer & 8-slot wheel.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "zx", "code": 5},
+              {"kind": "zx", "code": 35},
+              {"kind": "zx", "code": 4, "flags": 2},
+              {"kind": "zx", "code": 14, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          },
+          {
+            "name": "Sinclair 1",
+            "bindings": [
+              {"kind": "zx", "code": 21},
+              {"kind": "zx", "code": 22},
+              {"kind": "zx", "code": 24},
+              {"kind": "zx", "code": 23},
+              {"kind": "zx", "code": 20},
+              {"kind": "zx", "code": 35},
+              {"kind": "zx", "code": 4, "flags": 2},
+              {"kind": "zx", "code": 14, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          }
+        ],
+        "layerBinds": [
+          {"kind": "zx", "code": 37, "behavior": "pulse"},
+          {"kind": "zx", "code": 12, "behavior": "pulse"},
+          {"kind": "zx", "code": 7, "behavior": "pulse"},
+          {"kind": "zx", "code": 34, "behavior": "pulse"}
+        ],
+        "radial": [
+          {"label": "LASER", "bind": {"kind": "zx", "code": 5, "behavior": "pulse"}},
+          {"label": "TARGET", "bind": {"kind": "zx", "code": 14, "behavior": "pulse"}},
+          {"label": "MISSILE", "bind": {"kind": "zx", "code": 37, "behavior": "pulse"}},
+          {"label": "ECM", "bind": {"kind": "zx", "code": 12, "behavior": "pulse"}},
+          {"label": "DOCK", "bind": {"kind": "zx", "code": 7, "behavior": "pulse"}},
+          {"label": "HYPER", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}},
+          {"label": "CHART", "bind": {"kind": "zx", "code": 24, "behavior": "pulse"}},
+          {"label": "STATUS", "bind": {"kind": "zx", "code": 19, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "chuckieegg": {
+      "title": "Chuckie Egg",
+      "zxdbId": 958,
+      "primaryPreset": 4,
+      "notes": "Default 48K keys (Q Up, A Down, 9 Left, 0 Right, SPACE Jump); S starts, K redefines.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "DefaultKeys",
+            "bindings": [
+              {"kind": "zx", "code": 10},
+              {"kind": "zx", "code": 5},
+              {"kind": "zx", "code": 21},
+              {"kind": "zx", "code": 20},
+              {"kind": "zx", "code": 35},
+              {"kind": "zx", "code": 6, "behavior": "pulse"},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 35}
+            ]
+          },
+          {
+            "name": "QAOP+Space",
+            "bindings": [
+              {"kind": "zx", "code": 10},
+              {"kind": "zx", "code": 5},
+              {"kind": "zx", "code": 26},
+              {"kind": "zx", "code": 25},
+              {"kind": "zx", "code": 35},
+              {"kind": "zx", "code": 6, "behavior": "pulse"},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 35}
+            ]
+          }
+        ],
+        "radial": [
+          {"label": "START", "bind": {"kind": "zx", "code": 6, "behavior": "pulse"}},
+          {"label": "1P STRT", "bind": {"kind": "zx", "code": 15, "behavior": "pulse"}},
+          {"label": "PAUSE", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}},
+          {"label": "REDEF", "bind": {"kind": "zx", "code": 32, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "headoverheels": {
+      "title": "Head Over Heels",
+      "zxdbId": 2259,
+      "primaryPreset": 0,
+      "notes": "Isometric adventure: Fire jumps, SPACE carry/drop, ENTER swaps Head & Heels, H pauses.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "kempston", "code": 4},
+              {"kind": "zx", "code": 35, "behavior": "pulse"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          },
+          {
+            "name": "Sinclair 1",
+            "bindings": [
+              {"kind": "zx", "code": 21},
+              {"kind": "zx", "code": 22},
+              {"kind": "zx", "code": 24},
+              {"kind": "zx", "code": 23},
+              {"kind": "zx", "code": 20},
+              {"kind": "zx", "code": 35, "behavior": "pulse"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          }
+        ],
+        "layerBinds": [
+          {"kind": "zx", "code": 20, "behavior": "pulse"},
+          {"kind": "zx", "code": 16, "behavior": "pulse"},
+          {"kind": "zx", "code": 17, "behavior": "pulse"},
+          {"kind": "zx", "code": 18, "behavior": "pulse"}
+        ],
+        "radial": [
+          {"label": "SWAP", "bind": {"kind": "zx", "code": 30, "behavior": "pulse"}},
+          {"label": "CARRY", "bind": {"kind": "zx", "code": 35, "behavior": "pulse"}},
+          {"label": "PAUSE", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}},
+          {"label": "START", "bind": {"kind": "zx", "code": 20, "behavior": "pulse"}},
+          {"label": "KEMPSTN", "bind": {"kind": "zx", "code": 16, "behavior": "pulse"}},
+          {"label": "SINCLR", "bind": {"kind": "zx", "code": 17, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "targetrenegade": {
+      "title": "Target: Renegade",
+      "aliases": ["Target Renegade"],
+      "zxdbId": 4087,
+      "primaryPreset": 0,
+      "notes": "Beat-em-up: 4-way movement + Fire attack, 1/2 select players, H pauses.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "kempston", "code": 4},
+              {"kind": "kempston", "code": 5},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 35}
+            ]
+          },
+          {
+            "name": "Sinclair 1",
+            "bindings": [
+              {"kind": "zx", "code": 21},
+              {"kind": "zx", "code": 22},
+              {"kind": "zx", "code": 24},
+              {"kind": "zx", "code": 23},
+              {"kind": "zx", "code": 20},
+              {"kind": "zx", "code": 35},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"}
+            ]
+          }
+        ],
+        "radial": [
+          {"label": "1P STRT", "bind": {"kind": "zx", "code": 15, "behavior": "pulse"}},
+          {"label": "2P STRT", "bind": {"kind": "zx", "code": 16, "behavior": "pulse"}},
+          {"label": "PAUSE", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}},
+          {"label": "ENTER", "bind": {"kind": "zx", "code": 30, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "chaos": {
+      "title": "Chaos",
+      "aliases": ["Chaos: The Battle of Wizards"],
+      "zxdbId": 894,
+      "primaryPreset": 4,
+      "notes": "Tactical cursor: W/X/A/D orthogonal + R-layer Q/E/Z/C diagonals, S select, 0 end turn, I info, K cancel.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "ChaosKeys",
+            "bindings": [
+              {"kind": "zx", "code": 11},
+              {"kind": "zx", "code": 2},
+              {"kind": "zx", "code": 5},
+              {"kind": "zx", "code": 7},
+              {"kind": "zx", "code": 6, "behavior": "pulse"},
+              {"kind": "zx", "code": 20, "behavior": "pulse"},
+              {"kind": "zx", "code": 27, "behavior": "pulse"},
+              {"kind": "zx", "code": 32, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          },
+          {
+            "name": "QAOP+Space",
+            "bindings": [
+              {"kind": "zx", "code": 10},
+              {"kind": "zx", "code": 5},
+              {"kind": "zx", "code": 26},
+              {"kind": "zx", "code": 25},
+              {"kind": "zx", "code": 35},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 27, "behavior": "pulse"},
+              {"kind": "zx", "code": 20, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          }
+        ],
+        "layerBinds": [
+          {"kind": "zx", "code": 10},
+          {"kind": "zx", "code": 12},
+          {"kind": "zx", "code": 1},
+          {"kind": "zx", "code": 3}
+        ],
+        "radial": [
+          {"label": "SELECT", "bind": {"kind": "zx", "code": 6, "behavior": "pulse"}},
+          {"label": "END TRN", "bind": {"kind": "zx", "code": 20, "behavior": "pulse"}},
+          {"label": "INFO", "bind": {"kind": "zx", "code": 27, "behavior": "pulse"}},
+          {"label": "CANCEL", "bind": {"kind": "zx", "code": 32, "behavior": "pulse"}},
+          {"label": "NW (Q)", "bind": {"kind": "zx", "code": 10, "behavior": "pulse"}},
+          {"label": "NE (E)", "bind": {"kind": "zx", "code": 12, "behavior": "pulse"}},
+          {"label": "SW (Z)", "bind": {"kind": "zx", "code": 1, "behavior": "pulse"}},
+          {"label": "SE (C)", "bind": {"kind": "zx", "code": 3, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "rtype": {
+      "title": "R-Type",
+      "zxdbId": 4256,
+      "primaryPreset": 0,
+      "notes": "Kempston or QAOP+Space; hold Fire for Beam, SPACE attaches/detaches Force pod, 2 Kempston, H pauses.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "kempston", "code": 4},
+              {"kind": "zx", "code": 35, "behavior": "pulse"},
+              {"kind": "zx", "code": 16, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"}
+            ]
+          },
+          {
+            "name": "QAOP+Space",
+            "bindings": [
+              {"kind": "zx", "code": 10},
+              {"kind": "zx", "code": 5},
+              {"kind": "zx", "code": 26},
+              {"kind": "zx", "code": 25},
+              {"kind": "zx", "code": 35},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 35}
+            ]
+          }
+        ],
+        "radial": [
+          {"label": "POD", "bind": {"kind": "zx", "code": 35, "behavior": "pulse"}},
+          {"label": "KEMPSTN", "bind": {"kind": "zx", "code": 16, "behavior": "pulse"}},
+          {"label": "PAUSE", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}},
+          {"label": "START", "bind": {"kind": "zx", "code": 30, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "aufwiedersehenmonty": {
+      "title": "Auf Wiedersehen Monty",
+      "zxdbId": 328,
+      "primaryPreset": 0,
+      "notes": "Kempston or Sinclair 1; Up/Fire jump, 1/2 select controls, H pauses.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "kempston", "code": 4},
+              {"kind": "kempston", "code": 3},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 35, "behavior": "pulse"}
+            ]
+          },
+          {
+            "name": "Sinclair 1",
+            "bindings": [
+              {"kind": "zx", "code": 21},
+              {"kind": "zx", "code": 22},
+              {"kind": "zx", "code": 24},
+              {"kind": "zx", "code": 23},
+              {"kind": "zx", "code": 20},
+              {"kind": "zx", "code": 21},
+              {"kind": "zx", "code": 16, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 35, "behavior": "pulse"}
+            ]
+          }
+        ],
+        "radial": [
+          {"label": "START", "bind": {"kind": "zx", "code": 35, "behavior": "pulse"}},
+          {"label": "KEMPSTN", "bind": {"kind": "zx", "code": 15, "behavior": "pulse"}},
+          {"label": "SINCLR1", "bind": {"kind": "zx", "code": 16, "behavior": "pulse"}},
+          {"label": "PAUSE", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "rainbowislands": {
+      "title": "Rainbow Islands",
+      "zxdbId": 724,
+      "primaryPreset": 0,
+      "notes": "Kempston or Sinclair 1; A fires rainbow, Up/B jumps, 1 starts, H pauses.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "kempston", "code": 4},
+              {"kind": "kempston", "code": 3},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"}
+            ]
+          },
+          {
+            "name": "Sinclair 1",
+            "bindings": [
+              {"kind": "zx", "code": 21},
+              {"kind": "zx", "code": 22},
+              {"kind": "zx", "code": 24},
+              {"kind": "zx", "code": 23},
+              {"kind": "zx", "code": 20},
+              {"kind": "zx", "code": 21},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"}
+            ]
+          }
+        ],
+        "radial": [
+          {"label": "1P STRT", "bind": {"kind": "zx", "code": 15, "behavior": "pulse"}},
+          {"label": "2P STRT", "bind": {"kind": "zx", "code": 16, "behavior": "pulse"}},
+          {"label": "PAUSE", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}},
+          {"label": "ENTER", "bind": {"kind": "zx", "code": 30, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "jackthenipper": {
+      "title": "Jack the Nipper",
+      "zxdbId": 2564,
+      "primaryPreset": 0,
+      "notes": "Kempston or Sinclair 1; Fire uses/collects items, SPACE/ENTER drop, H pauses.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "kempston", "code": 4},
+              {"kind": "zx", "code": 35, "behavior": "pulse"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 15, "behavior": "pulse"}
+            ]
+          },
+          {
+            "name": "Sinclair 1",
+            "bindings": [
+              {"kind": "zx", "code": 21},
+              {"kind": "zx", "code": 22},
+              {"kind": "zx", "code": 24},
+              {"kind": "zx", "code": 23},
+              {"kind": "zx", "code": 20},
+              {"kind": "zx", "code": 35, "behavior": "pulse"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 16, "behavior": "pulse"}
+            ]
+          }
+        ],
+        "radial": [
+          {"label": "DROP", "bind": {"kind": "zx", "code": 35, "behavior": "pulse"}},
+          {"label": "START", "bind": {"kind": "zx", "code": 30, "behavior": "pulse"}},
+          {"label": "PAUSE", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}},
+          {"label": "KEY 1", "bind": {"kind": "zx", "code": 15, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "lotusespritturbochallenge": {
+      "title": "Lotus Esprit Turbo Challenge",
+      "zxdbId": 2937,
+      "primaryPreset": 1,
+      "notes": "Sinclair 1 (6/7/8/9/0) or QAOP+Space; Up accelerate, Down brake, Fire shifts gear.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Sinclair 1",
+            "bindings": [
+              {"kind": "zx", "code": 21},
+              {"kind": "zx", "code": 22},
+              {"kind": "zx", "code": 24},
+              {"kind": "zx", "code": 23},
+              {"kind": "zx", "code": 20},
+              {"kind": "zx", "code": 22},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 35}
+            ]
+          },
+          {
+            "name": "QAOP+Space",
+            "bindings": [
+              {"kind": "zx", "code": 10},
+              {"kind": "zx", "code": 5},
+              {"kind": "zx", "code": 26},
+              {"kind": "zx", "code": 25},
+              {"kind": "zx", "code": 35},
+              {"kind": "zx", "code": 5},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"}
+            ]
+          }
+        ],
+        "radial": [
+          {"label": "START", "bind": {"kind": "zx", "code": 30, "behavior": "pulse"}},
+          {"label": "GEAR", "bind": {"kind": "zx", "code": 20, "behavior": "pulse"}},
+          {"label": "PAUSE", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}},
+          {"label": "KEY 1", "bind": {"kind": "zx", "code": 15, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "spacecrusade": {
+      "title": "Space Crusade",
+      "zxdbId": 4660,
+      "primaryPreset": 0,
+      "notes": "Turn-based tactical: Kempston/Sinclair cursor + Fire select, SPACE menu, M map, ENTER confirm.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "kempston", "code": 4},
+              {"kind": "zx", "code": 35, "behavior": "pulse"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 37, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          },
+          {
+            "name": "Sinclair 1",
+            "bindings": [
+              {"kind": "zx", "code": 21},
+              {"kind": "zx", "code": 22},
+              {"kind": "zx", "code": 24},
+              {"kind": "zx", "code": 23},
+              {"kind": "zx", "code": 20},
+              {"kind": "zx", "code": 35, "behavior": "pulse"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 37, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          }
+        ],
+        "layerBinds": [
+          {"kind": "zx", "code": 15, "behavior": "pulse"},
+          {"kind": "zx", "code": 16, "behavior": "pulse"},
+          {"kind": "zx", "code": 17, "behavior": "pulse"},
+          {"kind": "zx", "code": 34, "behavior": "pulse"}
+        ],
+        "radial": [
+          {"label": "MENU", "bind": {"kind": "zx", "code": 35, "behavior": "pulse"}},
+          {"label": "CONFIRM", "bind": {"kind": "zx", "code": 30, "behavior": "pulse"}},
+          {"label": "MAP", "bind": {"kind": "zx", "code": 37, "behavior": "pulse"}},
+          {"label": "PAUSE", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}},
+          {"label": "SQUAD 1", "bind": {"kind": "zx", "code": 15, "behavior": "pulse"}},
+          {"label": "SQUAD 2", "bind": {"kind": "zx", "code": 16, "behavior": "pulse"}},
+          {"label": "SQUAD 3", "bind": {"kind": "zx", "code": 17, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "skooldaze": {
+      "title": "Skool Daze",
+      "zxdbId": 4549,
+      "primaryPreset": 4,
+      "notes": "Microsphere keyboard: Q/A/O/P move, F fire catapult, J jump, S sit/stand, H hit, W write.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "SkoolKeys",
+            "bindings": [
+              {"kind": "zx", "code": 10},
+              {"kind": "zx", "code": 5},
+              {"kind": "zx", "code": 26},
+              {"kind": "zx", "code": 25},
+              {"kind": "zx", "code": 8, "behavior": "pulse"},
+              {"kind": "zx", "code": 33, "behavior": "pulse"},
+              {"kind": "zx", "code": 6, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          },
+          {
+            "name": "QAOP+Space",
+            "bindings": [
+              {"kind": "zx", "code": 10},
+              {"kind": "zx", "code": 5},
+              {"kind": "zx", "code": 26},
+              {"kind": "zx", "code": 25},
+              {"kind": "zx", "code": 35},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 6, "behavior": "pulse"},
+              {"kind": "zx", "code": 33, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          }
+        ],
+        "layerBinds": [
+          {"kind": "zx", "code": 14, "behavior": "pulse"},
+          {"kind": "zx", "code": 30, "behavior": "pulse"},
+          {"kind": "zx", "code": 35, "behavior": "pulse"},
+          {"kind": "zx", "code": 15, "behavior": "pulse"}
+        ],
+        "radial": [
+          {"label": "FIRE", "bind": {"kind": "zx", "code": 8, "behavior": "pulse"}},
+          {"label": "JUMP", "bind": {"kind": "zx", "code": 33, "behavior": "pulse"}},
+          {"label": "SIT", "bind": {"kind": "zx", "code": 6, "behavior": "pulse"}},
+          {"label": "HIT", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}},
+          {"label": "WRITE", "bind": {"kind": "zx", "code": 14, "behavior": "pulse"}},
+          {"label": "ENTER", "bind": {"kind": "zx", "code": 30, "behavior": "pulse"}},
+          {"label": "SPACE", "bind": {"kind": "zx", "code": 35, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "backtoskool": {
+      "title": "Back to Skool",
+      "zxdbId": 362,
+      "primaryPreset": 0,
+      "notes": "Kempston/Sinclair + Skool actions (J jump, S sit, F fire, H hit, D drop, W write, C catch, K kiss).",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "kempston", "code": 4},
+              {"kind": "zx", "code": 33, "behavior": "pulse"},
+              {"kind": "zx", "code": 6, "behavior": "pulse"},
+              {"kind": "zx", "code": 7, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          },
+          {
+            "name": "Sinclair 1",
+            "bindings": [
+              {"kind": "zx", "code": 21},
+              {"kind": "zx", "code": 22},
+              {"kind": "zx", "code": 24},
+              {"kind": "zx", "code": 23},
+              {"kind": "zx", "code": 20},
+              {"kind": "zx", "code": 33, "behavior": "pulse"},
+              {"kind": "zx", "code": 6, "behavior": "pulse"},
+              {"kind": "zx", "code": 7, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          }
+        ],
+        "layerBinds": [
+          {"kind": "zx", "code": 8, "behavior": "pulse"},
+          {"kind": "zx", "code": 34, "behavior": "pulse"},
+          {"kind": "zx", "code": 14, "behavior": "pulse"},
+          {"kind": "zx", "code": 32, "behavior": "pulse"}
+        ],
+        "radial": [
+          {"label": "FIRE", "bind": {"kind": "zx", "code": 8, "behavior": "pulse"}},
+          {"label": "JUMP", "bind": {"kind": "zx", "code": 33, "behavior": "pulse"}},
+          {"label": "SIT", "bind": {"kind": "zx", "code": 6, "behavior": "pulse"}},
+          {"label": "DROP", "bind": {"kind": "zx", "code": 7, "behavior": "pulse"}},
+          {"label": "HIT", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}},
+          {"label": "WRITE", "bind": {"kind": "zx", "code": 14, "behavior": "pulse"}},
+          {"label": "CATCH", "bind": {"kind": "zx", "code": 3, "behavior": "pulse"}},
+          {"label": "KISS", "bind": {"kind": "zx", "code": 32, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "greatescape": {
+      "title": "The Great Escape",
+      "aliases": ["Great Escape"],
+      "zxdbId": 2125,
+      "primaryPreset": 0,
+      "notes": "Kempston/Sinclair 1; Fire pick up/use/climb, SPACE examine/inventory, P pauses.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "kempston", "code": 4},
+              {"kind": "zx", "code": 35, "behavior": "pulse"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 25, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          },
+          {
+            "name": "Sinclair 1",
+            "bindings": [
+              {"kind": "zx", "code": 21},
+              {"kind": "zx", "code": 22},
+              {"kind": "zx", "code": 24},
+              {"kind": "zx", "code": 23},
+              {"kind": "zx", "code": 20},
+              {"kind": "zx", "code": 35, "behavior": "pulse"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 25, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          }
+        ],
+        "layerBinds": [
+          {"kind": "zx", "code": 15, "behavior": "pulse"},
+          {"kind": "zx", "code": 16, "behavior": "pulse"},
+          {"kind": "zx", "code": 17, "behavior": "pulse"},
+          {"kind": "zx", "code": 18, "behavior": "pulse"}
+        ],
+        "radial": [
+          {"label": "EXAMINE", "bind": {"kind": "zx", "code": 35, "behavior": "pulse"}},
+          {"label": "ENTER", "bind": {"kind": "zx", "code": 30, "behavior": "pulse"}},
+          {"label": "PAUSE", "bind": {"kind": "zx", "code": 25, "behavior": "pulse"}},
+          {"label": "KEY 1", "bind": {"kind": "zx", "code": 15, "behavior": "pulse"}},
+          {"label": "KEY 2", "bind": {"kind": "zx", "code": 16, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "lordsofmidnight": {
+      "title": "The Lords of Midnight",
+      "aliases": ["Lords of Midnight"],
+      "zxdbId": 6604,
+      "primaryPreset": 4,
+      "notes": "Mike Singleton strategy: 1/3/5/7 look N/E/S/W, M move, N night/dawn, T think, C choose lord.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Midnight",
+            "bindings": [
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 19, "behavior": "pulse"},
+              {"kind": "zx", "code": 23, "behavior": "pulse"},
+              {"kind": "zx", "code": 17, "behavior": "pulse"},
+              {"kind": "zx", "code": 37, "behavior": "pulse"},
+              {"kind": "zx", "code": 38, "behavior": "pulse"},
+              {"kind": "zx", "code": 14, "behavior": "pulse"},
+              {"kind": "zx", "code": 3, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          },
+          {
+            "name": "Cursor",
+            "bindings": [
+              {"kind": "zx", "code": 23},
+              {"kind": "zx", "code": 24},
+              {"kind": "zx", "code": 19},
+              {"kind": "zx", "code": 22},
+              {"kind": "zx", "code": 20},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 37, "behavior": "pulse"},
+              {"kind": "zx", "code": 38, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          }
+        ],
+        "layerBinds": [
+          {"kind": "zx", "code": 13, "behavior": "pulse"},
+          {"kind": "zx", "code": 5, "behavior": "pulse"},
+          {"kind": "zx", "code": 8, "behavior": "pulse"},
+          {"kind": "zx", "code": 31, "behavior": "pulse"}
+        ],
+        "radial": [
+          {"label": "MOVE", "bind": {"kind": "zx", "code": 37, "behavior": "pulse"}},
+          {"label": "NIGHT", "bind": {"kind": "zx", "code": 38, "behavior": "pulse"}},
+          {"label": "THINK", "bind": {"kind": "zx", "code": 14, "behavior": "pulse"}},
+          {"label": "LORD", "bind": {"kind": "zx", "code": 3, "behavior": "pulse"}},
+          {"label": "LOOK", "bind": {"kind": "zx", "code": 31, "behavior": "pulse"}},
+          {"label": "RECRUIT", "bind": {"kind": "zx", "code": 13, "behavior": "pulse"}},
+          {"label": "FIGHT", "bind": {"kind": "zx", "code": 8, "behavior": "pulse"}},
+          {"label": "APPRCH", "bind": {"kind": "zx", "code": 5, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "macadambumper": {
+      "title": "Macadam Bumper",
+      "zxdbId": 2957,
+      "primaryPreset": 4,
+      "notes": "Pinball: Left/B left flipper (Z), Right/A right flipper (M), Up/X plunger (SPACE), T tilt.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Flippers",
+            "bindings": [
+              {"kind": "zx", "code": 35},
+              {"kind": "zx", "code": 30},
+              {"kind": "zx", "code": 1},
+              {"kind": "zx", "code": 37},
+              {"kind": "zx", "code": 37},
+              {"kind": "zx", "code": 1},
+              {"kind": "zx", "code": 35},
+              {"kind": "zx", "code": 14, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"}
+            ]
+          },
+          {
+            "name": "QAOP+Space",
+            "bindings": [
+              {"kind": "zx", "code": 10},
+              {"kind": "zx", "code": 5},
+              {"kind": "zx", "code": 26},
+              {"kind": "zx", "code": 25},
+              {"kind": "zx", "code": 35},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 14, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 35}
+            ]
+          }
+        ],
+        "radial": [
+          {"label": "LAUNCH", "bind": {"kind": "zx", "code": 35, "behavior": "pulse"}},
+          {"label": "TILT", "bind": {"kind": "zx", "code": 14, "behavior": "pulse"}},
+          {"label": "PAUSE", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}},
+          {"label": "ENTER", "bind": {"kind": "zx", "code": 30, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "matchdayii": {
+      "title": "Match Day II",
+      "zxdbId": 3070,
+      "primaryPreset": 0,
+      "notes": "Kempston or Sinclair 1; hold Fire for kick power/loft, 1/2/3 menu select, H pauses.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "kempston", "code": 4},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 35}
+            ]
+          },
+          {
+            "name": "Sinclair 1",
+            "bindings": [
+              {"kind": "zx", "code": 21},
+              {"kind": "zx", "code": 22},
+              {"kind": "zx", "code": 24},
+              {"kind": "zx", "code": 23},
+              {"kind": "zx", "code": 20},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 16, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 35}
+            ]
+          }
+        ],
+        "radial": [
+          {"label": "START", "bind": {"kind": "zx", "code": 30, "behavior": "pulse"}},
+          {"label": "KEY 1", "bind": {"kind": "zx", "code": 15, "behavior": "pulse"}},
+          {"label": "KEY 2", "bind": {"kind": "zx", "code": 16, "behavior": "pulse"}},
+          {"label": "PAUSE", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "rebelstar": {
+      "title": "Rebelstar",
+      "zxdbId": 4058,
+      "primaryPreset": 4,
+      "notes": "Julian Gollop squad tactics: QAOP+Space/ENTER move & select, M map, I info, E end turn.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "QAOP+Space",
+            "bindings": [
+              {"kind": "zx", "code": 10},
+              {"kind": "zx", "code": 5},
+              {"kind": "zx", "code": 26},
+              {"kind": "zx", "code": 25},
+              {"kind": "zx", "code": 35, "behavior": "pulse"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 27, "behavior": "pulse"},
+              {"kind": "zx", "code": 12, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          },
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "kempston", "code": 4},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 27, "behavior": "pulse"},
+              {"kind": "zx", "code": 12, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "layer"}
+            ]
+          }
+        ],
+        "layerBinds": [
+          {"kind": "zx", "code": 37, "behavior": "pulse"},
+          {"kind": "zx", "code": 8, "behavior": "pulse"},
+          {"kind": "zx", "code": 15, "behavior": "pulse"},
+          {"kind": "zx", "code": 16, "behavior": "pulse"}
+        ],
+        "radial": [
+          {"label": "SELECT", "bind": {"kind": "zx", "code": 35, "behavior": "pulse"}},
+          {"label": "END TRN", "bind": {"kind": "zx", "code": 12, "behavior": "pulse"}},
+          {"label": "INFO", "bind": {"kind": "zx", "code": 27, "behavior": "pulse"}},
+          {"label": "MAP", "bind": {"kind": "zx", "code": 37, "behavior": "pulse"}},
+          {"label": "FIRE", "bind": {"kind": "zx", "code": 8, "behavior": "pulse"}},
+          {"label": "ENTER", "bind": {"kind": "zx", "code": 30, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "commando": {
+      "title": "Commando",
+      "zxdbId": 9325,
+      "primaryPreset": 0,
+      "notes": "Kempston or Sinclair 1; A fires rifle, B throws grenade (SPACE), 1 starts, H pauses.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "kempston", "code": 4},
+              {"kind": "zx", "code": 35, "behavior": "pulse"},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"}
+            ]
+          },
+          {
+            "name": "Sinclair 1",
+            "bindings": [
+              {"kind": "zx", "code": 21},
+              {"kind": "zx", "code": 22},
+              {"kind": "zx", "code": 24},
+              {"kind": "zx", "code": 23},
+              {"kind": "zx", "code": 20},
+              {"kind": "zx", "code": 35, "behavior": "pulse"},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"}
+            ]
+          }
+        ],
+        "radial": [
+          {"label": "GRENADE", "bind": {"kind": "zx", "code": 35, "behavior": "pulse"}},
+          {"label": "START", "bind": {"kind": "zx", "code": 15, "behavior": "pulse"}},
+          {"label": "PAUSE", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}},
+          {"label": "ENTER", "bind": {"kind": "zx", "code": 30, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "dandarepilotofthefuture": {
+      "title": "Dan Dare: Pilot of the Future",
+      "aliases": ["Dan Dare"],
+      "zxdbId": 1235,
+      "primaryPreset": 0,
+      "notes": "Kempston or Cursor; Fire shoots/punches, SPACE selects/opens inventory, H pauses.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "kempston", "code": 4},
+              {"kind": "zx", "code": 35, "behavior": "pulse"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 15, "behavior": "pulse"}
+            ]
+          },
+          {
+            "name": "Cursor",
+            "bindings": [
+              {"kind": "zx", "code": 23},
+              {"kind": "zx", "code": 24},
+              {"kind": "zx", "code": 19},
+              {"kind": "zx", "code": 22},
+              {"kind": "zx", "code": 20},
+              {"kind": "zx", "code": 35, "behavior": "pulse"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 15, "behavior": "pulse"}
+            ]
+          }
+        ],
+        "radial": [
+          {"label": "WEAPON", "bind": {"kind": "zx", "code": 35, "behavior": "pulse"}},
+          {"label": "START", "bind": {"kind": "zx", "code": 30, "behavior": "pulse"}},
+          {"label": "PAUSE", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}},
+          {"label": "KEY 1", "bind": {"kind": "zx", "code": 15, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "exolon": {
+      "title": "Exolon",
+      "zxdbId": 1686,
+      "primaryPreset": 0,
+      "notes": "Kempston or Sinclair 1; tap Fire for laser, hold Fire for grenade/missile, Up jumps, Down ducks.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "kempston", "code": 4},
+              {"kind": "kempston", "code": 3},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 35, "behavior": "pulse"}
+            ]
+          },
+          {
+            "name": "Sinclair 1",
+            "bindings": [
+              {"kind": "zx", "code": 21},
+              {"kind": "zx", "code": 22},
+              {"kind": "zx", "code": 24},
+              {"kind": "zx", "code": 23},
+              {"kind": "zx", "code": 20},
+              {"kind": "zx", "code": 21},
+              {"kind": "zx", "code": 16, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 35, "behavior": "pulse"}
+            ]
+          }
+        ],
+        "radial": [
+          {"label": "START", "bind": {"kind": "zx", "code": 35, "behavior": "pulse"}},
+          {"label": "KEMPSTN", "bind": {"kind": "zx", "code": 15, "behavior": "pulse"}},
+          {"label": "SINCLR1", "bind": {"kind": "zx", "code": 16, "behavior": "pulse"}},
+          {"label": "PAUSE", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "trapdoor": {
+      "title": "The Trap Door",
+      "aliases": ["Trap Door"],
+      "zxdbId": 5388,
+      "primaryPreset": 0,
+      "notes": "Kempston or QAOP+Space; Fire picks up/uses/opens Trap Door, H pauses.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "kempston", "code": 4},
+              {"kind": "zx", "code": 35, "behavior": "pulse"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 15, "behavior": "pulse"}
+            ]
+          },
+          {
+            "name": "QAOP+Space",
+            "bindings": [
+              {"kind": "zx", "code": 10},
+              {"kind": "zx", "code": 5},
+              {"kind": "zx", "code": 26},
+              {"kind": "zx", "code": 25},
+              {"kind": "zx", "code": 35},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 35}
+            ]
+          }
+        ],
+        "radial": [
+          {"label": "ACTION", "bind": {"kind": "zx", "code": 35, "behavior": "pulse"}},
+          {"label": "START", "bind": {"kind": "zx", "code": 30, "behavior": "pulse"}},
+          {"label": "PAUSE", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}},
+          {"label": "KEY 1", "bind": {"kind": "zx", "code": 15, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "saboteur": {
+      "title": "Saboteur!",
+      "zxdbId": 4293,
+      "primaryPreset": 0,
+      "notes": "Kempston or Sinclair 1; Up jump/climb, Down crouch/pick up, Fire punch/throw, H pauses.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "kempston", "code": 4},
+              {"kind": "zx", "code": 35, "behavior": "pulse"},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"}
+            ]
+          },
+          {
+            "name": "Sinclair 1",
+            "bindings": [
+              {"kind": "zx", "code": 21},
+              {"kind": "zx", "code": 22},
+              {"kind": "zx", "code": 24},
+              {"kind": "zx", "code": 23},
+              {"kind": "zx", "code": 20},
+              {"kind": "zx", "code": 35, "behavior": "pulse"},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 34, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"}
+            ]
+          }
+        ],
+        "radial": [
+          {"label": "START", "bind": {"kind": "zx", "code": 30, "behavior": "pulse"}},
+          {"label": "SPACE", "bind": {"kind": "zx", "code": 35, "behavior": "pulse"}},
+          {"label": "PAUSE", "bind": {"kind": "zx", "code": 34, "behavior": "pulse"}},
+          {"label": "KEY 1", "bind": {"kind": "zx", "code": 15, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "horacegoesskiing": {
+      "title": "Horace Goes Skiing",
+      "zxdbId": 2351,
+      "primaryPreset": 3,
+      "notes": "16K/48K classic: Cursor keys (5/6/7/8) or QAOP; cross road then ski slalom.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Cursor",
+            "bindings": [
+              {"kind": "zx", "code": 23},
+              {"kind": "zx", "code": 24},
+              {"kind": "zx", "code": 19},
+              {"kind": "zx", "code": 22},
+              {"kind": "zx", "code": 20},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 16, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 35}
+            ]
+          },
+          {
+            "name": "QAOP+Space",
+            "bindings": [
+              {"kind": "zx", "code": 10},
+              {"kind": "zx", "code": 5},
+              {"kind": "zx", "code": 26},
+              {"kind": "zx", "code": 25},
+              {"kind": "zx", "code": 35},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 16, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 35}
+            ]
+          }
+        ],
+        "radial": [
+          {"label": "ENTER", "bind": {"kind": "zx", "code": 30, "behavior": "pulse"}},
+          {"label": "SPACE", "bind": {"kind": "zx", "code": 35, "behavior": "pulse"}},
+          {"label": "KEY 1", "bind": {"kind": "zx", "code": 15, "behavior": "pulse"}},
+          {"label": "KEY 2", "bind": {"kind": "zx", "code": 16, "behavior": "pulse"}}
+        ]
+      }
+    },
+    "deathchase": {
+      "title": "Deathchase",
+      "aliases": ["3D Deathchase"],
+      "zxdbId": 1303,
+      "primaryPreset": 0,
+      "notes": "16K/48K speeder bike chase: Left/Right steer, Up/Down accelerate/brake, A fires laser.",
+      "controls": {
+        "defaultScheme": 0,
+        "schemes": [
+          {
+            "name": "Kempston",
+            "bindings": [
+              {"kind": "kempston", "code": 3},
+              {"kind": "kempston", "code": 2},
+              {"kind": "kempston", "code": 1},
+              {"kind": "kempston", "code": 0},
+              {"kind": "kempston", "code": 4},
+              {"kind": "zx", "code": 35, "behavior": "pulse"},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 35}
+            ]
+          },
+          {
+            "name": "Sinclair 1",
+            "bindings": [
+              {"kind": "zx", "code": 21},
+              {"kind": "zx", "code": 22},
+              {"kind": "zx", "code": 24},
+              {"kind": "zx", "code": 23},
+              {"kind": "zx", "code": 20},
+              {"kind": "zx", "code": 35, "behavior": "pulse"},
+              {"kind": "zx", "code": 15, "behavior": "pulse"},
+              {"kind": "zx", "code": 30, "behavior": "pulse"},
+              {"kind": "radial"},
+              {"kind": "zx", "code": 35}
+            ]
+          }
+        ],
+        "radial": [
+          {"label": "START", "bind": {"kind": "zx", "code": 30, "behavior": "pulse"}},
+          {"label": "SPACE", "bind": {"kind": "zx", "code": 35, "behavior": "pulse"}},
+          {"label": "KEY 1", "bind": {"kind": "zx", "code": 15, "behavior": "pulse"}},
+          {"label": "KEY 2", "bind": {"kind": "zx", "code": 16, "behavior": "pulse"}}
+        ]
+      }
+    }
+  }
+}
